@@ -29,6 +29,7 @@
 - **Top 30 Finalist** — eGovPH Hackathon 2026 (150+ teams nationwide).
 - **2nd Runner-Up** — iSITE National AI Hackathon 2026 (30+ participating institutions).
 - [**Microsoft Certified: Azure AI Fundamentals**](https://www.credly.com/badges/d51596f8-03e9-4a39-8d3b-4f613344b89e/linked_in) — August 2026.
+- [**AWS Academy Graduate - Cloud Foundations**](https://www.credly.com/badges/a6708290-bda6-4fca-8170-5e0befb2dc46/public_url) — December 2026.
 
 ## 🚀 Skills & Dev Stack
 
